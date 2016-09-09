@@ -1,0 +1,1 @@
+You are using this add-on as-is. It is provided without warranty or guarantee.
